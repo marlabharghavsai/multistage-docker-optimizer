@@ -96,3 +96,5 @@ docker run --rm -it myapp-go:multistage /bin/sh
 <!-- nodejs-optimized -->
 
 <!-- golang-optimized -->
+
+<!-- security-scanned -->
