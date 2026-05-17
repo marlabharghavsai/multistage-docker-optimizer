@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  compiled-naive:
+    build:
+      context: ./compiled-app
+      dockerfile: Dockerfile.naive
+    ports:
+      - "8081:8080"
+
+  compiled-multistage:
+    build:
+      context: ./compiled-app
+      dockerfile: Dockerfile.multistage
+    ports:
+      - "8082:8080"
+
+  interpreted-naive:
+    build:
+      context: ./interpreted-app
+      dockerfile: Dockerfile.naive
+    ports:
+      - "3001:3000"
+
+  interpreted-multistage:
+    build:
+      context: ./interpreted-app
+      dockerfile: Dockerfile.multistage
+    ports:
+      - "3002:3000"
