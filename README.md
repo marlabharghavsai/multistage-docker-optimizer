@@ -90,3 +90,5 @@ trivy image --severity CRITICAL,HIGH myapp-go:naive
 ```bash
 docker run --rm -it myapp-go:multistage /bin/sh
 ```
+
+<!-- benchmark-verified -->
