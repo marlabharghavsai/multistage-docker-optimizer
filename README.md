@@ -92,3 +92,5 @@ docker run --rm -it myapp-go:multistage /bin/sh
 ```
 
 <!-- benchmark-verified -->
+
+<!-- nodejs-optimized -->
