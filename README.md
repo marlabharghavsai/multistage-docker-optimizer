@@ -100,3 +100,5 @@ docker run --rm -it myapp-go:multistage /bin/sh
 <!-- security-scanned -->
 
 <!-- multi-stage-complete -->
+
+<!-- ready-for-review -->
