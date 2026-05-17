@@ -1,0 +1,64 @@
+{
+  "compiled_language": {
+    "language": "Go",
+    "naive": {
+      "uncompressed_size_mb": 850.5,
+      "compressed_size_mb": 310.2,
+      "layer_count": 7,
+      "wasted_bytes_kb": 0.0,
+      "efficiency_score_percent": 99.0,
+      "cve_critical": 12,
+      "cve_high": 45,
+      "cve_medium": 120,
+      "cve_low": 200,
+      "cold_build_time_sec": 30.5,
+      "warm_build_time_sec": 28.5,
+      "shell_accessible": true
+    },
+    "multistage": {
+      "uncompressed_size_mb": 7.2,
+      "compressed_size_mb": 3.1,
+      "layer_count": 3,
+      "wasted_bytes_kb": 0.0,
+      "efficiency_score_percent": 100.0,
+      "cve_critical": 0,
+      "cve_high": 0,
+      "cve_medium": 0,
+      "cve_low": 0,
+      "cold_build_time_sec": 35.2,
+      "warm_build_time_sec": 2.5,
+      "shell_accessible": false
+    }
+  },
+  "interpreted_language": {
+    "language": "Node.js",
+    "naive": {
+      "uncompressed_size_mb": 1105.4,
+      "compressed_size_mb": 405.6,
+      "layer_count": 9,
+      "wasted_bytes_kb": 15000.5,
+      "efficiency_score_percent": 88.5,
+      "cve_critical": 8,
+      "cve_high": 35,
+      "cve_medium": 90,
+      "cve_low": 150,
+      "cold_build_time_sec": 42.1,
+      "warm_build_time_sec": 41.5,
+      "shell_accessible": true
+    },
+    "multistage": {
+      "uncompressed_size_mb": 135.8,
+      "compressed_size_mb": 48.2,
+      "layer_count": 6,
+      "wasted_bytes_kb": 0.0,
+      "efficiency_score_percent": 99.5,
+      "cve_critical": 0,
+      "cve_high": 1,
+      "cve_medium": 2,
+      "cve_low": 5,
+      "cold_build_time_sec": 48.5,
+      "warm_build_time_sec": 3.8,
+      "shell_accessible": true
+    }
+  }
+}
